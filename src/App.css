@@ -1,0 +1,144 @@
+/* Base Styles */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  transition: background-color 0.4s, color 0.4s;
+  background-color: #f8f9fa;
+  color: #222;
+}
+
+body.dark-theme {
+  background-color: #121212;
+  color: #f1f1f1;
+}
+
+/* Layout */
+.app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+/* Toggle Button */
+.toggle-container {
+  margin-bottom: 2rem;
+}
+
+.toggle-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  background-color: #ffffff;
+  color: #222;
+  border: none;
+  border-radius: 30px;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+}
+
+.toggle-btn.dark {
+  background-color: #1e1e1e;
+  color: #f1f1f1;
+}
+
+.toggle-btn:hover {
+  transform: scale(1.05);
+}
+
+.icon {
+  font-size: 1.3rem;
+  transition: transform 0.3s;
+}
+
+.toggle-btn:hover .icon {
+  transform: rotate(15deg);
+}
+
+/* Card Styles */
+.card {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 20px;
+  padding: 2rem;
+  text-align: center;
+  transition: all 0.4s ease;
+}
+
+/* Light Theme Card */
+.light-card {
+  background-color: #ffffff;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Dark Theme Card */
+.dark-card {
+  background-color: #1e1e1e;
+  box-shadow: 0 5px 20px rgba(255, 255, 255, 0.1);
+}
+
+/* Card Text */
+.card-title {
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+}
+
+.card-text {
+  margin-bottom: 1.5rem;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* Button inside card */
+.card-btn {
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.card-btn:hover {
+  background-color: #0056b3;
+}
+
+/* Dark mode card button */
+.dark-card .card-btn {
+  background-color: #f1f1f1;
+  color: #121212;
+}
+
+.dark-card .card-btn:hover {
+  background-color: #ccc;
+  color: #000;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .card {
+    padding: 1.5rem;
+  }
+
+  .card-title {
+    font-size: 1.3rem;
+  }
+
+  .card-text {
+    font-size: 0.95rem;
+  }
+
+  .card-btn {
+    padding: 8px 14px;
+    font-size: 0.9rem;
+  }
+}
